@@ -1,5 +1,5 @@
 (() => {
-  const endpoint = 'https://justashley-api.goldenk9.net/request';
+  const endpoint = 'https://goldenk9.net/just-ashley/request';
   for (const form of document.querySelectorAll('.request-form')) {
     form.action = endpoint;
     form.addEventListener('submit', async (event) => {
