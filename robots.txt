@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://justashley.goldenk9.net/sitemap.xml
