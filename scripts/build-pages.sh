@@ -3,6 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 dest="${1:-dist}"
 if [[ "$dest" != "dist" ]]; then echo "Build destination must be dist"; exit 1; fi
+rm -rf -- "$dest"
 mkdir -p "$dest"
 cp index.html robots.txt sitemap.xml "$dest/"
 cp -R assets services experiences "$dest/"
