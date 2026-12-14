@@ -1,23 +1,23 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#071b4a"><meta name="robots" content="index,follow">
-<title>Just Ashley | Experiences</title><link rel="stylesheet" href="/assets/ashley-v6.css"></head>
+<title>Just Ashley | Experiences</title><link rel="stylesheet" href="/assets/ashley-v6.css?v=nav-social-1"></head>
 <body class="ja-semantic-page experiences-semantic">
 <nav class="mobile-dock" aria-label="Mobile navigation">
 <div class="mobile-dock-brand">Just Ashley <span>♡</span></div>
 <div class="mobile-dock-links">
-<a href="">Home</a><a href="/services">Services</a><a href="/experiences">Events</a><a class="dock-request" href="#request">Request</a>
+<a href="/">Home</a><a href="/services/">Services</a><a href="/experiences/" aria-current="page">Events</a><a href="#socials">Socials</a><a class="dock-request" href="#request">Request</a>
 </div>
 </nav>
 <div class="ja-desktop"><header class="ja-topbar">
-    <a class="ja-brand" href=""><span>Just Ashley <i>♡</i></span><small>LLC · ELEVATED ACCESSIBLE SERVICES</small></a>
+    <a class="ja-brand" href="/"><span>Just Ashley <i>♡</i></span><small>LLC · ELEVATED ACCESSIBLE SERVICES</small></a>
     <nav aria-label="Primary navigation">
-      <a href="">HOME</a>
-      <a href="/services">SERVICES</a>
-      <a href="/experiences" class="active">EXPERIENCES</a>
-      <a href="/services#about">ABOUT</a>
-      <a href="/services#client-development">CLIENT DEVELOPMENT</a>
-      <a class="ja-start" href="#request">GET STARTED →</a>
+      <a href="/">HOME</a>
+      <a href="/services/">SERVICES</a>
+      <a href="/experiences/" class="active" aria-current="page">EXPERIENCES</a>
+      <a href="/services/#about">ABOUT</a>
+      <a href="/services/#client-development">CLIENT DEVELOPMENT</a>
+      <a href="#socials">SOCIALS</a><a class="ja-start" href="#request">GET STARTED →</a>
     </nav>
   </header>
 <main>
@@ -121,6 +121,7 @@
       </section>
       <a class="m-big-cta" href="#request">REQUEST ELEVATED SERVICES →</a>
     </section>
+<section class="ja-social" id="socials" aria-labelledby="social-title"><div class="ja-social-inner"><span class="ja-social-kicker">LET'S CONNECT</span><h2 id="social-title">Follow Just Ashley</h2><p>Care, accessibility and unforgettable experiences — stay connected with Ashley.</p><div class="ja-social-links"><a href="https://www.instagram.com/ashleyam9438/" target="_blank" rel="noopener noreferrer"><span>◎</span><strong>Instagram</strong><small>@ashleyam9438</small></a><div class="ja-social-pending"><span>♪</span><strong>TikTok</strong><small>Profile coming soon</small></div><div class="ja-social-pending"><span>in</span><strong>LinkedIn</strong><small>Profile coming soon</small></div></div></div></section>
 <section class="request-panel" id="request">
 <div class="request-inner">
 <div class="request-copy"><span>JUST ASHLEY LLC</span><h2>Request Elevated Services</h2>
@@ -134,11 +135,11 @@
 <option>Transportation & Logistics</option><option>In-Home Support</option><option>Event Support</option>
 <option>Travel Concierge</option><option>Custom / Elevated Experience</option>
 </select></label>
-<label class="request-wide">Tell us what you need<textarea name="description" minlength="20" required placeholder="A little about the person, event, trip, or day-to-day support you're looking for…"></textarea></label>
+<label class="request-wide">Tell us what you need<textarea name="description" minlength="20" required placeholder="Describe the general service, event, trip or support you need. Please omit sensitive personal details."></textarea></label>
 <input class="form-trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<input type="hidden" name="company" value="Just Ashley client preview">
+<input type="hidden" name="company" value="Just Ashley">
 <input type="hidden" name="budget" value="To be discussed"><input type="hidden" name="timeline" value="To be discussed">
-<input type="hidden" name="consent" value="yes">
+<label class="request-wide ja-consent"><input type="checkbox" name="consent" value="yes" required> I agree that Ashley may contact me about this inquiry. Please do not include medical records, diagnoses, or other sensitive information.</label>
 <button class="request-submit request-wide" type="submit">Send Request →</button>
 </form></div></section>
 <script src="/assets/static-form.js" defer></script></body></html>

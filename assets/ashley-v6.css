@@ -924,3 +924,23 @@
   .ja-desktop{display:none!important}
   .ja-semantic-page{background:#061742}
 }
+
+/* Just Ashley: shared navigation and accessible social footer */
+html{scroll-padding-top:80px}
+#socials,#request,#about,#client-development,#our-services{scroll-margin-top:84px}
+.ja-topbar nav{flex-wrap:wrap;row-gap:8px}
+.ja-topbar a:focus-visible,.mobile-dock a:focus-visible,.ja-social a:focus-visible{outline:3px solid #d58cff;outline-offset:3px}
+.ja-social{background:#eef4ff;color:#13224b;padding:46px 20px;text-align:center}
+.ja-social-inner{max-width:900px;margin:auto}
+.ja-social-kicker{color:#6537a7;letter-spacing:.14em;font-size:.75rem;font-weight:800}
+.ja-social h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:10px 0}
+.ja-social p{margin:0 auto 24px;max-width:580px;line-height:1.5}
+.ja-social-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ja-social-links>a,.ja-social-pending{display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 8px;background:#fff;border:1px solid #d8d8ed;border-radius:16px;color:#16254e;text-decoration:none}
+.ja-social-links span{font-size:1.65rem;color:#6738b2;font-weight:800}
+.ja-social-links small{font-size:.76rem;overflow-wrap:anywhere}
+.ja-social-links a:hover{border-color:#6738b2}
+.ja-social-pending{opacity:.72}
+.ja-consent{display:flex!important;align-items:flex-start;gap:10px;font-size:.86rem;line-height:1.5}
+.ja-consent input{width:auto!important;min-width:18px;margin-top:3px;flex-shrink:0}
+@media(max-width:700px){.mobile-dock-links a{font-size:10px!important;padding:9px 2px!important}.ja-social{padding:36px 12px}.ja-social-links{gap:6px}.ja-social-links>a,.ja-social-pending{padding:14px 4px}.ja-social-links strong{font-size:.88rem}.ja-social-links small{font-size:.68rem}}
