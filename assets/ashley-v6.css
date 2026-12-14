@@ -694,7 +694,7 @@
   .services-live-page{padding-top:0}
   .svc-hero{grid-template-columns:1fr;min-height:0}.svc-hero-copy{padding:40px 22px 34px}.svc-script{font-size:38px}.svc-hero h1{font-size:56px}.svc-hero p{font-size:14px}.svc-hero-photo{min-height:360px}
   .svc-ribbon{grid-template-columns:repeat(2,1fr);padding:21px 15px}.svc-ribbon div:last-child{grid-column:1/-1}
-  .svc-intro{grid-template-columns:1fr;min-height:0}.svc-intro-photo{min-height:275px}.svc-intro-copy{padding:34px 20px 38px}.svc-intro-copy h2{font-size:42px}.svc-hand{position:static;transform:none;margin:23px 0 0;font-size:25px;text-align:right}
+  .svc-intro{grid-template-columns:minmax(0,1fr);min-height:0}.svc-intro-photo{min-height:275px;min-width:0}.svc-intro-copy{min-width:0;padding:34px 20px 38px}.svc-intro-copy h2{font-size:42px}.svc-hand{position:static;transform:none;margin:23px 0 0;font-size:25px;text-align:right}
   .svc-catalog{padding:38px 14px}.svc-catalog-head{display:block}.svc-catalog-head h2{font-size:43px}.svc-catalog-head>p{margin-top:14px}.svc-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.svc-card{min-height:330px}.svc-card-photo{height:125px}.svc-card-body{padding:14px 12px}.svc-card h3{font-size:12px}.svc-card p{font-size:8px}
   .svc-support{grid-template-columns:1fr}.svc-support-photo{min-height:280px}.svc-support-copy{padding:34px 18px}.svc-support-copy h2{font-size:39px}.svc-support-grid{grid-template-columns:repeat(2,1fr)}
   .svc-bottom-cta{display:block;text-align:center;padding:30px 18px}.svc-bottom-cta h2{font-size:28px}.svc-bottom-cta>a{width:100%;margin-top:18px}
@@ -944,3 +944,10 @@ html{scroll-padding-top:80px}
 .ja-consent{display:flex!important;align-items:flex-start;gap:10px;font-size:.86rem;line-height:1.5}
 .ja-consent input{width:auto!important;min-width:18px;margin-top:3px;flex-shrink:0}
 @media(max-width:700px){.mobile-dock-links a{font-size:10px!important;padding:9px 2px!important}.ja-social{padding:36px 12px}.ja-social-links{gap:6px}.ja-social-links>a,.ja-social-pending{padding:14px 4px}.ja-social-links strong{font-size:.88rem}.ja-social-links small{font-size:.68rem}}
+
+/* Preserve narrow mobile layouts without clipped text or CTA overflow. */
+@media(max-width:700px){
+  .services-live-page .svc-intro-copy h2{font-size:clamp(30px,9.5vw,42px);overflow-wrap:anywhere}
+  .services-live-page .ja-bottom-cta{grid-template-columns:minmax(0,1fr);gap:18px;padding:26px 18px}
+  .services-live-page .ja-bottom-infinity{font-size:56px}
+}
